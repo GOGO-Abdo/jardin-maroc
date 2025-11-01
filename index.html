@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jardin Numérique de la Marche Verte</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Écran d'accueil avec formulaire -->
+        <div id="formScreen" class="screen active">
+            <h1>🌱 Jardin de la Marche Verte</h1>
+            <p>Plante ta fleur pour le Maroc !</p>
+            
+            <form id="plantForm">
+                <input type="text" id="userName" placeholder="Ton prénom" required>
+                <textarea id="userMessage" placeholder="Ton message pour le Maroc..." required></textarea>
+                <button type="submit">Planter ma Fleur !</button>
+            </form>
+            
+            <div class="instructions">
+                <p>Scanne ce QR code pour participer</p>
+            </div>
+        </div>
+
+        <!-- Écran d'affichage des plantes -->
+        <div id="displayScreen" class="screen">
+            <h1>Notre Jardin Collectif</h1>
+            <div id="garden" class="garden-container">
+                <!-- Les plantes apparaîtront ici -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
